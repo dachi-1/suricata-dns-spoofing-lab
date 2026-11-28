@@ -24,7 +24,7 @@ Simulate Redirection & Test Traffic: Added a microsoft.com -> 10.10.1.5 entry in
 
 Confirm Alert Logging: Verified /var/log/suricata/fast.log recorded ICMP Ping Traffic Detected and LOCAL DNS Spoofing Attempt alerts in real time.
 
-![Simulated Network Topology](Screenshots/Code_Generated_Image(1).png)
+![Simulated Network Topology](Screenshots/Code_Generated_Image%20%281%29.png)
 
 ![Suricata Rules and Fast Log](Screenshots/Code_Generated_Image(4).png)
 
