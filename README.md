@@ -28,11 +28,5 @@ Confirm Alert Logging: Verified /var/log/suricata/fast.log recorded ICMP Ping Tr
 
 ![Suricata Rules and Fast Log](Screenshots/Code_Generated_Image%20%284%29.png)
 
-Key Takeaways
 
-Custom Suricata rules (sid + content matching) provide fast, auditable visibility into ICMP and DNS-spoofing-style traffic in fast.log.
-
-Clearing stale PID files before restarting the daemon avoids startup collisions during rule iteration.
-
-Editing the local hosts file and sending synthetic UDP payloads demonstrated end-to-end packet flow and detection safely inside an isolated lab.
 
