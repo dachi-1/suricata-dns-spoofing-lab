@@ -26,7 +26,7 @@ Confirm Alert Logging: Verified /var/log/suricata/fast.log recorded ICMP Ping Tr
 
 ![Simulated Network Topology](Screenshots/Code_Generated_Image%20%281%29.png)
 
-![Suricata Rules and Fast Log](Screenshots/Code_Generated_Image(4).png)
+![Suricata Rules and Fast Log](Screenshots/Code_Generated_Image%20%284%29.png)
 
 Key Takeaways
 
