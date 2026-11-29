@@ -1,5 +1,6 @@
 # suricata-dns-spoofing-lab
 Multi-segment DNS spoofing simulation and Suricata 8.0.3 IDS detection lab (Group-1 module) using Kali Linux, Ettercap, Windows 10, and Ubuntu.
+
 Overview
 
 Built a segmented virtualized lab environment to simulate DNS spoofing/redirection traffic, configure custom Suricata 8.0.3 intrusion detection rules, and verify real-time alert logging across network segments.
